@@ -8,7 +8,7 @@ An unofficial fan project for the original **Diablo**. Return to Tristram, desce
 
 ## Join the Windows playtest
 
-**[Download Alpha I for Windows](https://github.com/WordhordHearth/Diablo-Resurrected/releases/download/v0.1.0-alpha.15/Diablo-Resurrected-Setup.zip)** · 363 MiB. [Release notes](https://github.com/WordhordHearth/Diablo-Resurrected/releases/tag/v0.1.0-alpha.15) | [Join the Discord](https://discord.gg/EDPBuQXEks)
+**[Download Alpha I for Windows](https://github.com/WordhordHearth/Diablo-Resurrected/releases/download/v0.1.0-alpha.16/Diablo-Resurrected-Setup.zip)** · 363 MiB. [Release notes](https://github.com/WordhordHearth/Diablo-Resurrected/releases/tag/v0.1.0-alpha.16) | [Join the Discord](https://discord.gg/EDPBuQXEks)
 
 ## Installation
 
