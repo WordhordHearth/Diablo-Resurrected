@@ -1,23 +1,51 @@
-# Diablo Resurrected · Alpha I
+# Diablo Resurrected · Alpha II
 
-> **Early playtest.** Alpha I has had limited testing. You may encounter bugs, performance issues, or hardware compatibility problems. If something goes wrong, please [report what happened](#report-a-bug).
+> **Early playtest.** Alpha II is an active playtest build. You may encounter bugs, performance issues, or hardware compatibility problems. If something goes wrong, please [report what happened](#report-a-bug).
 
-An unofficial fan project for the original **Diablo**. Return to Tristram, descend all sixteen dungeon floors, and face Diablo in Hell. Press **G** mid-fight to switch between classic graphics and the new 3D world. The fight keeps going.
+An unofficial fan project for the original **Diablo** and **Hellfire**. Return to Tristram, customize your hero across all six classes, descend into the original sixteen dungeon floors and the **Hellfire Hive**, and press **G** mid-fight to switch seamlessly between classic graphics and the new 3D world.
 
-[![Heroes around the character selection campfire](screenshots/camp.jpg)](screenshots/camp.jpg)
+[![Act I character selection screen with campfire, watchtower, stormy valley, and hero roster](screenshots/character-select.jpg)](screenshots/character-select.jpg)
 
 ## Join the Windows playtest
 
-**[Download Alpha I for Windows](https://github.com/WordhordHearth/Diablo-Resurrected/releases/download/v0.1.0-alpha.16/Diablo-Resurrected-Setup.zip)** · 363 MiB. [Release notes](https://github.com/WordhordHearth/Diablo-Resurrected/releases/tag/v0.1.0-alpha.16) | [Join the Discord](https://discord.gg/EDPBuQXEks)
+**[Download Alpha II for Windows](https://github.com/WordhordHearth/Diablo-Resurrected/releases/download/v0.2.0-alpha.3/Diablo-Resurrected-Setup.zip)** · 469 MiB. [Release notes](https://github.com/WordhordHearth/Diablo-Resurrected/releases/tag/v0.2.0-alpha.3) | [Join the Discord](https://discord.gg/EDPBuQXEks)
+
+> **Already have Alpha I or an earlier Alpha II installed?** Open your existing `DiabloLauncher.exe` and choose **Update** to upgrade directly to `0.2.0-alpha.3` (your saves carry over automatically, and updates from `0.2.0-alpha.2` reuse converted game assets automatically).
+
+## What's new in Alpha II
+
+- **Full 6-Class Character Creation:** Customize Warrior, Rogue, Sorcerer, Monk, Bard, and Barbarian with **10 hairstyles per class**, **9 male beards**, **5 3D eyebrow styles**, selectable faces, skin tones, eye colors, makeup, jewelry, lore markings, cloth dye colors, and upgraded hair and skin shaders.
+- **Rebuilt Act I Character Selection:** A new 3D Act I character selection screen with stormy clouds, valley mist, unified class heights, **Resurrected / SSF / Hardcore / Ironman** mode badges, and an in-place character delete confirmation.
+- **Dynamic Weather in Tristram:** Tristram shifts naturally through clear night skies, drifting ground mist, rain, and thunderstorms — with wet roofs, roof-eave runoff, puddles, mud bootprints, thunder and lightning, and your hero carrying a burning pitch torch or storm lantern through bad weather.
+- **Hellfire Hive, 3D Runestones & Volumetric Dungeon Fire:** Full 3D visuals for the Hellfire Hive dungeon, redesigned Hellfire entrances in Tristram, native 3D Hellfire runestones, and volumetric fluid fire on Cathedral Burning Crosses and Catacombs torches/braziers. *(Crypt dungeon visuals are included as early work-in-progress placeholders and will receive a full art pass in a later update.)*
+- **Broader Compatibility, Performance & Polish:** Full **Battle.net and Steam** Diablo II: Resurrected support, non-AVX2 CPU and AMD Radeon Vulkan fixes, non-destructive Verify & Repair, major 4K town and dungeon frame-rate improvements, a 3D opening-gate loading screen, rebuilt Settings menu, live **UI Scale (75%–150%)**, **5× world zoom**, town running, and controller support.
+
+### Character selection & customization
+
+| Rebuilt Act I character select | Full 6-class character creation |
+|:---:|:---:|
+| [![Act I 3D character selection screen](screenshots/character-select.jpg)](screenshots/character-select.jpg) | [![Character creation screen inside the tavern](screenshots/character-creation.jpg)](screenshots/character-creation.jpg) |
+
+### Dynamic weather in Tristram
+
+| Night storm & hooded lantern (5× zoom) | Drifting ground mist & pitch torch |
+|:---:|:---:|
+| [![Tristram during a heavy night storm outside Griswold's forge with rain, puddles, roof-eave runoff, and hooded lantern](screenshots/tristram-storm.jpg)](screenshots/tristram-storm.jpg) | [![Tristram in drifting ground mist with burning pitch torch](screenshots/tristram-mist.jpg)](screenshots/tristram-mist.jpg) |
+
+### Into the Hellfire Hive
+
+[![Exploring the Hellfire Hive in full 3D](screenshots/hive-dungeon.jpg)](screenshots/hive-dungeon.jpg)
+
+---
 
 ## Installation
 
-**Update Diablo II: Resurrected before Setup.** Modern graphics require the latest D2R game files available as of November 26, 2026. In Battle.net, select **Diablo II: Resurrected**, open the gear beside **Play**, and choose **Check for Updates**. Let the update finish. If our launcher already stopped while converting interface art, reopen it and choose **Resume**.
+**Update Diablo II: Resurrected before Setup.** Modern graphics require an up-to-date **Battle.net** or **Steam** installation of Diablo II: Resurrected. In Battle.net, select **Diablo II: Resurrected**, open the gear beside **Play**, and choose **Check for Updates** (or verify updates in Steam).
 
-1. Have the original **Diablo** installed. For modern graphics, also install **Diablo II: Resurrected**. **Hellfire** is optional. Modern graphics require a Vulkan-capable GPU. Minimum hardware is still being established during the alpha.
-2. Extract the whole ZIP to a folder where you want to keep the game. Open **DiabloLauncher.exe** and choose **Setup**.
-3. Select your Diablo folder containing `DIABDAT.MPQ`, your Hellfire folder if you own the expansion, and your Diablo II: Resurrected folder for modern graphics. Allow about half an hour for the first conversion. Slower PCs may take longer.
-4. When the launcher says **Ready to Play**, choose **Play**. The game installs in the launcher's **Game** subfolder.
+1. Have the original **Diablo** installed. For modern graphics, also install **Diablo II: Resurrected** (Battle.net or Steam). **Hellfire** is optional. Modern graphics require a Vulkan-capable GPU.
+2. Extract the ZIP to a folder of your choice (such as `C:\Games\Diablo`), open **DiabloLauncher.exe**, and choose **Setup**.
+3. Select your Diablo folder containing `DIABDAT.MPQ`, your Hellfire folder if you own the expansion, and your Diablo II: Resurrected folder (`C:\Program Files (x86)\Diablo II Resurrected` or your Steam library folder) for modern graphics. Allow about 30 minutes for the first conversion. Slower PCs may take longer.
+4. When the launcher says **Ready to Play**, choose **Play**. The game installs inside the launcher's **Game** subfolder.
 
 ### Choose your game folders
 
@@ -27,9 +55,9 @@ Open **Setup** and use **Browse** beside each game you own. Your drive letter an
 |---|---|---|
 | Diablo | `D:\Games\Classic\Diablo` | Open the folder containing **DIABDAT.MPQ**. In GOG Galaxy, select Diablo and use **Manage installation → Show folder**. |
 | Hellfire (optional) | `D:\Games\Classic\Diablo\hellfire` | Open the folder containing **hellfire.mpq**, **hfmonk.mpq**, **hfmusic.mpq**, and **hfvoice.mpq**. Leave this field blank to play without Hellfire. |
-| Diablo II: Resurrected (modern graphics) | `D:\Games\Diablo II Resurrected` | In Battle.net, select Diablo II: Resurrected and use the gear beside **Play → Show in Explorer**. Select the game folder one level above **Data**. It contains both **.build.info** and **Data**. |
+| Diablo II: Resurrected (modern graphics) | `D:\Games\Diablo II Resurrected` | Supports **Battle.net** (`Play → Gear → Show in Explorer`) and **Steam** (`Manage → Browse local files`). Select the game root folder containing **D2R.exe**, **.build.info**, and **Data**. |
 
-[![Alpha I Setup with valid Diablo, Hellfire, and Diablo II: Resurrected folder selections](screenshots/launcher-folders.png)](screenshots/launcher-folders.png)
+[![Launcher Setup with valid Diablo, Hellfire, and Diablo II: Resurrected folder selections](screenshots/launcher-folders.png)](screenshots/launcher-folders.png)
 
 ### Ready to play
 
@@ -39,21 +67,19 @@ The launcher creates its own **Game** subfolder automatically. When installation
 
 ## Quality of life
 
-Alpha I already includes dozens of quality-of-life improvements, with more planned. Here are a few you’ll notice as you play.
-- Shop in a Diablo II–style grid. Browse Griswold’s stock and compare items with what you’re wearing.
-- Organize your loot. Store gear across 100 stash pages and Ctrl-click to move items between your stash and inventory.
-- Keep a second weapon set ready. Swap between two equipped sets, carry eight potions in a two-row belt, and set automatic gold pickup separately for town and dungeon.
-- See what a stat does for your hero. Hover over an attribute to see its base value, cap, and class-specific effects.
-- Choose how to cast. The quick spell picker distinguishes learned spells, class skills, staff charges, and scrolls.
-- Choose your view. Zoom in up to 4×, press G to switch between classic and modern graphics during play, and press F4 to take a screenshot, including at the campfire.
+Alpha II includes dozens of quality-of-life improvements, with more planned:
+- **Shop & trade smoothly:** Browse Griswold's Diablo II–style grid, compare items with what you're wearing, move and equip gear while trading or browsing your stash, and sell any sellable item at any merchant.
+- **Organize your loot:** Store gear across **100 stash pages** and Ctrl-click to move items between your stash and inventory.
+- **Stay ready for combat:** Swap between two equipped weapon sets, carry eight potions in a two-row belt, run in town, and set automatic gold pickup separately for town and dungeon.
+- **Clearer character & spell tools:** Hover over attributes for base values, caps, and class-specific effects, and use the grouped quick-spell picker for learned spells, class skills, staff charges, and scrolls.
+- **Customize your view & controls:** Zoom in up to **5×**, adjust live **UI Scale (75%–150%)** and **Resolution Scale (75%–100%)**, play with keyboard/mouse or a **controller**, press **G** to switch between classic and modern graphics mid-fight, and press **F4** to take a screenshot.
 
 ## Known limitations
 
-- Hardware support is still being tested. Modern graphics require a Vulkan-capable GPU. We’re still working on performance and haven’t established minimum hardware specs. If you report slowdowns, please include your GPU, resolution, and where they happened.
-- The Caves can hitch. You may see brief pauses in lava-heavy areas. The lava flow itself also needs another visual pass.
-- Some equipment looks different when worn. An item’s inventory icon and its equipped model can differ. If you find one, a screenshot with the inventory open lets us see both at once.
-- Hellfire’s visual overhaul is incomplete. The original campaign’s sixteen floors are the focus of Alpha I. The Hive and Crypt still need further environment work.
-
+- **Hardware support is still being tested.** Modern graphics require a Vulkan-capable GPU, and formal minimum hardware specs are still being established. If you report slowdowns, please include your GPU, resolution, and where they happened.
+- **Crypt visuals are early placeholders.** While the Hellfire Hive now has full 3D visuals, the Hellfire Crypt currently uses rough placeholder art and will receive a full visual overhaul in a future update.
+- **The Caves can hitch.** You may see brief pauses in lava-heavy areas, and the lava flow animation is queued for another visual pass.
+- **Some equipment looks different when worn.** Certain items' inventory icons and equipped 3D models still differ and are queued for an item consistency pass.
 
 ## One dungeon, two views
 
@@ -97,10 +123,10 @@ Compare gear at Griswold's forge, preview a repair quote, and move loot between 
 
 ## Choose your rules
 
-Create a Warrior, Rogue, or Sorcerer at the campfire. Hellfire adds the Monk, Bard, and Barbarian.
+Create a Warrior, Rogue, or Sorcerer — or add Hellfire for the Monk, Bard, and Barbarian.
 
 - **Solo Self-Found (SSF)** gives your hero a personal stash. You can still shop in town.
-- **Hardcore** gives your hero one life. Fallen heroes remain at the campfire as ghosts.
+- **Hardcore** gives your hero one life. Fallen heroes remain as ghosts.
 - **Ironman** combines Hardcore and SSF. Stock up before your first descent. Afterward you can walk back for quests and expansion access, but town services and your stash close.
 
 | Choose Ironman | Fallen Hardcore hero |
@@ -111,4 +137,4 @@ Create a Warrior, Rogue, or Sorcerer at the campfire. Hellfire adds the Monk, Ba
 
 If Setup stops, choose **Open log** in the error window. The log is saved on your PC and includes local folder paths. Review it before sharing. Keep the **Game** folder so **Resume** can reuse completed steps.
 
-Use the bug icon in the launcher or game to prepare a report. Review it, then share it in the [playtest Discord](https://discord.gg/EDPBuQXEks) or paste it into a **[new GitHub issue](https://github.com/WordhordHearth/Diablo-Resurrected/issues/new)**. Include your class, dungeon floor, graphics mode, and what you were doing when it happened. For visual problems, **F4** takes a screenshot. Occasional hitches in lava areas are a known playtest issue.
+Use the bug icon in the launcher or game to prepare a report. Review it, then share it in the [playtest Discord](https://discord.gg/EDPBuQXEks) or paste it into a **[new GitHub issue](https://github.com/WordhordHearth/Diablo-Resurrected/issues/new)**. Include your class, dungeon floor, graphics mode, and what you were doing when it happened. For visual problems, **F4** takes a screenshot.
