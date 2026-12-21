@@ -1,0 +1,50 @@
+Copyright (c) 2026 WordhordHearth. All rights reserved.
+
+Diablo Resurrected — Proprietary License (All Rights Reserved)
+
+1. Scope
+This license applies to all original software, binaries, native renderer components,
+launcher and asset-conversion tools, shaders, configuration files, documentation,
+screenshots, and original authored 3D, 2D, and audio assets created or distributed
+by WordhordHearth for Diablo Resurrected ("the Project").
+
+2. Permitted Use
+You are granted a limited, non-exclusive, non-transferable, revocable license to
+download, install, and run unmodified official releases of the Project solely for
+personal, non-commercial gameplay, using your own legally owned copies of the
+required original games.
+
+3. Restrictions
+Except where expressly permitted by applicable open-source licenses for third-party
+components (Section 4), you may NOT, without prior written permission from
+WordhordHearth:
+- Copy, redistribute, mirror, sell, or repackage any portion of the Project or its
+  release packages;
+- Modify, adapt, or create derivative works based on the Project;
+- Extract, load, hook, wrap, or reuse the Project's binaries, shaders, configuration
+  files, original authored assets, or Project-generated runtime assets in any
+  third-party application, engine, VR wrapper, mod, or external project.
+
+4. Third-Party Open-Source Components
+Official releases include third-party open-source libraries and components (including
+DevilutionX, Diligent Engine, SDL_audiolib under LGPL v3 or later, libsmackerdec
+under LGPL v2.1 or later, and other libraries listed in Other/THIRD_PARTY_LICENSES.txt
+distributed with the launcher). Each third-party component remains governed by its
+own license. Nothing in this license limits or overrides any rights granted under
+those licenses, including your right to replace LGPL-licensed dynamic libraries with
+interface-compatible modified versions for your own use and to reverse engineer the
+combined work solely to debug those modifications.
+
+5. Unofficial Fan Project & Trademarks
+Diablo, Diablo: Hellfire, and Diablo II: Resurrected are trademarks or registered
+trademarks of Blizzard Entertainment, Inc. Diablo Resurrected is an independent,
+unofficial fan project and is not affiliated with, endorsed by, or sponsored by
+Blizzard Entertainment, Inc. No Blizzard game data or assets are distributed in this
+repository or its releases.
+
+6. Disclaimer of Warranty
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL WORDHORDHEARTH BE LIABLE
+FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION
+WITH THE PROJECT.
