@@ -1,4 +1,4 @@
-Copyright (c) 2026 WordhordHearth. All rights reserved.
+Copyright (c) 2026 Arakion LLC (Wordhord). All rights reserved.
 
 Diablo Resurrected — Proprietary License (All Rights Reserved)
 
@@ -6,7 +6,7 @@ Diablo Resurrected — Proprietary License (All Rights Reserved)
 This license applies to all original software, binaries, native renderer components,
 launcher and asset-conversion tools, shaders, configuration files, documentation,
 screenshots, and original authored 3D, 2D, and audio assets created or distributed
-by WordhordHearth for Diablo Resurrected ("the Project").
+by Arakion LLC / Wordhord for Diablo Resurrected ("the Project").
 
 2. Permitted Use
 You are granted a limited, non-exclusive, non-transferable, revocable license to
@@ -17,7 +17,7 @@ required original games.
 3. Restrictions
 Except where expressly permitted by applicable open-source licenses for third-party
 components (Section 4), you may NOT, without prior written permission from
-WordhordHearth:
+Arakion LLC:
 - Copy, redistribute, mirror, sell, or repackage any portion of the Project or its
   release packages;
 - Modify, adapt, or create derivative works based on the Project;
@@ -45,6 +45,6 @@ repository or its releases.
 6. Disclaimer of Warranty
 THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
 INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL WORDHORDHEARTH BE LIABLE
-FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION
-WITH THE PROJECT.
+PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL ARAKION LLC OR WORDHORD
+BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE PROJECT.
