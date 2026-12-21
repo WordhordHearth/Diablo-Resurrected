@@ -1,50 +1,79 @@
+Diablo Resurrected — Proprietary License
 Copyright (c) 2026 Arakion LLC (Wordhord). All rights reserved.
 
-Diablo Resurrected — Proprietary License (All Rights Reserved)
-
 1. Scope
-This license applies to all original software, binaries, native renderer components,
-launcher and asset-conversion tools, shaders, configuration files, documentation,
-screenshots, and original authored 3D, 2D, and audio assets created or distributed
-by Arakion LLC / Wordhord for Diablo Resurrected ("the Project").
 
-2. Permitted Use
-You are granted a limited, non-exclusive, non-transferable, revocable license to
-download, install, and run unmodified official releases of the Project solely for
-personal, non-commercial gameplay, using your own legally owned copies of the
-required original games.
+This license covers only the original contributions to Diablo Resurrected
+("the Project") in which Arakion LLC ("Arakion") owns the relevant rights
+("Arakion Materials"). These may include code in the game, renderer, launcher
+and conversion tools, as well as shaders, configuration, documentation,
+artwork, models and audio. All rights in the Arakion Materials that are not
+expressly granted are reserved.
 
-3. Restrictions
-Except where expressly permitted by applicable open-source licenses for third-party
-components (Section 4), you may NOT, without prior written permission from
-Arakion LLC:
-- Copy, redistribute, mirror, sell, or repackage any portion of the Project or its
-  release packages;
-- Modify, adapt, or create derivative works based on the Project;
-- Extract, load, hook, wrap, or reuse the Project's binaries, shaders, configuration
-  files, original authored assets, or Project-generated runtime assets in any
-  third-party application, engine, VR wrapper, mod, or external project.
+Third-party software and game content remain subject to the rights of their
+respective owners. A file, screenshot or other output may contain material
+from several sources. Including, converting or packaging that material does
+not give Arakion ownership of the underlying third-party content.
 
-4. Third-Party Open-Source Components
-Official releases include third-party open-source libraries and components (including
-DevilutionX, Diligent Engine, SDL_audiolib under LGPL v3 or later, libsmackerdec
-under LGPL v2.1 or later, and other libraries listed in Other/THIRD_PARTY_LICENSES.txt
-distributed with the launcher). Each third-party component remains governed by its
-own license. Nothing in this license limits or overrides any rights granted under
-those licenses, including your right to replace LGPL-licensed dynamic libraries with
-interface-compatible modified versions for your own use and to reverse engineer the
-combined work solely to debug those modifications.
+2. Personal gameplay
 
-5. Unofficial Fan Project & Trademarks
-Diablo, Diablo: Hellfire, and Diablo II: Resurrected are trademarks or registered
-trademarks of Blizzard Entertainment, Inc. Diablo Resurrected is an independent,
-unofficial fan project and is not affiliated with, endorsed by, or sponsored by
-Blizzard Entertainment, Inc. No Blizzard game data or assets are distributed in this
-repository or its releases.
+Arakion grants you a limited, non-exclusive, non-transferable, revocable
+license to download, install, update and run official, unmodified releases
+for personal, non-commercial gameplay. You must use your own lawfully
+acquired copies of the required games. This permission includes the local
+copies and conversions made by the official tools for that purpose.
 
-6. Disclaimer of Warranty
-THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
-INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL ARAKION LLC OR WORDHORD
-BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
-CONNECTION WITH THE PROJECT.
+3. Restrictions on Arakion Materials
+
+Subject to Sections 2 and 4, the following uses of Arakion Materials
+require Arakion's prior written permission.
+
+- Copy, redistribute, mirror, sell or repackage Arakion Materials, on their
+  own or as part of a release package.
+- Modify, adapt or create derivative works of Arakion Materials.
+- Extract or reuse Arakion Materials in another application, game, engine,
+  mod or VR wrapper, including when those materials are embedded in files
+  generated during installation.
+
+Compatibility with the Project alone does not make independently written
+software subject to these restrictions.
+
+4. Third-party licenses and other rights
+
+Third-party licenses govern the components they cover and take precedence
+over any conflicting term here. The Project includes a modified version of
+DevilutionX, which is licensed under the Sustainable Use License, version
+1.0. Its permissions and conditions, including those governing modification
+and non-commercial redistribution, remain in effect for the software it
+covers.
+
+The Project also includes Diligent Engine, SDL_audiolib (GNU LGPL version 3
+or later), libsmackerdec (GNU LGPL version 2.1 or later) and other third-party
+components. The launcher distribution includes notices and terms in
+Other/THIRD_PARTY_LICENSES.txt. It also includes the two media libraries'
+source code and rebuild instructions in Other/MediaLibrarySources.zip.
+
+You may replace the LGPL libraries with interface-compatible modified
+versions. To the extent required by the applicable LGPL, you may modify the
+library portions of the combined work, modify the work for your own use
+and reverse engineer the combined work to debug those modifications.
+
+Nothing in this license limits rights that applicable law does not allow
+us to restrict, including applicable rights relating to interoperability.
+You may view and fork this public repository on GitHub as permitted by
+GitHub's Terms of Service.
+
+5. Unofficial fan project
+
+Diablo Resurrected is an independent, unofficial fan project. It is not
+affiliated with, endorsed by or sponsored by Blizzard Entertainment, Inc.
+All trademarks belong to their respective owners. Arakion grants no rights
+in Blizzard's games, artwork or trademarks.
+
+6. Warranty and liability
+
+To the fullest extent permitted by applicable law, Arakion provides the
+Project "as is", without express or implied warranties, including warranties
+of merchantability, fitness for a particular purpose and non-infringement.
+To the fullest extent permitted by applicable law, Arakion disclaims
+liability for claims or damages arising from the Project or its use.
